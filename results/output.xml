@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.7 on win32)" generated="2026-04-28T11:21:29.758817" rpa="false" schemaversion="5">
+<suite id="s1" name="TestAutomateFor kong tem now tum" source="C:\Users\Chitsanucha.Su\Documents\GitHub\TestAutomateFor_kong_tem_now_tum">
+<suite id="s1-s1" name="Testcases" source="C:\Users\Chitsanucha.Su\Documents\GitHub\TestAutomateFor_kong_tem_now_tum\testcases">
+<suite id="s1-s1-s1" name="TC001all" source="C:\Users\Chitsanucha.Su\Documents\GitHub\TestAutomateFor_kong_tem_now_tum\testcases\TC001all.robot">
+<test id="s1-s1-s1-t1" name="Test002" line="96">
+<kw name="Open web">
+<kw name="New Browser" owner="Browser">
+<msg time="2026-04-28T11:21:30.060938" level="INFO">{"browser": "chromium", "headless": false, "args": ["--start-maximized"], "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "C:\\Users\\Chitsanucha.Su\\Documents\\GitHub\\TestAutomateFor_kong_tem_now_tum\\results\\browser\\traces\\temp\\d80f6ed0-98fb-4207-b310-ddc825f76d4a"}</msg>
+<msg time="2026-04-28T11:21:30.146545" level="INFO">Starting Browser process C:\Users\Chitsanucha.Su\Documents\My project Automate test\Lib\site-packages\Browser\wrapper\index.js using at 127.0.0.1:52883</msg>
+<msg time="2026-04-28T11:21:31.717115" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"args":["--start-maximized"],"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"C:\\Users\\Chitsanucha.Su\\Documents\\GitHub\\TestAutomateFor_kong_tem_now_tum\\results\\browser\\traces\\temp\\d80f6ed0-98fb-4207-b310-ddc825f76d4a"}</msg>
+<arg>${Browser}</arg>
+<arg>${False}</arg>
+<arg>args=["--start-maximized"]</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new playwright Browser with specified options.</doc>
+<status status="PASS" start="2026-04-28T11:21:30.059642" elapsed="1.658241"/>
+</kw>
+<kw name="New Context" owner="Browser">
+<msg time="2026-04-28T11:21:31.720477" level="INFO">{
+  "acceptDownloads": true,
+  "bypassCSP": false,
+  "forcedColors": "none",
+  "ignoreHTTPSErrors": false,
+  "javaScriptEnabled": true,
+  "offline": false,
+  "reducedMotion": "no-preference",
+  "serviceWorkers": "allow",
+  "viewport": null
+}</msg>
+<msg time="2026-04-28T11:21:31.738234" level="INFO">Successfully created context. </msg>
+<msg time="2026-04-28T11:21:31.738540" level="INFO">{'acceptDownloads': True, 'bypassCSP': False, 'forcedColors': 'none', 'ignoreHTTPSErrors': False, 'javaScriptEnabled': True, 'offline': False, 'reducedMotion': 'no-preference', 'serviceWorkers': 'allow', 'viewport': None}</msg>
+<arg>viewport=${None}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new BrowserContext with specified options.</doc>
+<status status="PASS" start="2026-04-28T11:21:31.718453" elapsed="0.020295"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<msg time="2026-04-28T11:21:34.421865" level="INFO">Successfully initialized new page object and opened url: https://qabrains.com/practice-site</msg>
+<arg>${URL}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2026-04-28T11:21:31.739009" elapsed="2.683845"/>
+</kw>
+<status status="PASS" start="2026-04-28T11:21:30.058594" elapsed="4.364693"/>
+</kw>
+<kw name="SEC2 FOR REG">
+<kw name="Click" owner="Browser">
+<msg time="2026-04-28T11:21:34.428372" level="INFO">Clicks the element 'css=#welcome-note [href="https://practice.qabrains.com"]'.</msg>
+<arg>${start_btn}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-04-28T11:21:34.426512" elapsed="0.198594"/>
+</kw>
+<kw name="Switch Page" owner="Browser">
+<msg time="2026-04-28T11:21:34.629493" level="INFO">Switching to page NEW,context CURRENT, browser CURRENT</msg>
+<msg time="2026-04-28T11:21:34.824951" level="INFO">Activated new page page=dfafc97d-1248-46f7-96b9-378fb0177c54</msg>
+<arg>NEW</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Switches the active browser page to another open page by ``id`` or ``NEW``.</doc>
+<status status="PASS" start="2026-04-28T11:21:34.626135" elapsed="0.199422"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-04-28T11:21:34.827261" level="INFO">Clicks the element 'css=[id="demo-module"] Span:has-text("Registration")'.</msg>
+<arg>${REG_lbl}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-04-28T11:21:34.825954" elapsed="0.961505"/>
+</kw>
+<status status="PASS" start="2026-04-28T11:21:34.424461" elapsed="1.363361"/>
+</kw>
+<kw name="Fill Name">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-04-28T11:21:36.623149" level="INFO">Waited for Element with selector id=name at state visible</msg>
+<arg>${ID.REG_btn}</arg>
+<arg>visible</arg>
+<arg>timeout=10s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-04-28T11:21:35.789211" elapsed="0.834554"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-04-28T11:21:36.625544" level="INFO">Fills the text 'John_hum_doe' in the given field.</msg>
+<arg>${ID.REG_btn}</arg>
+<arg>${Name}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-04-28T11:21:36.624117" elapsed="0.020011"/>
+</kw>
+<status status="PASS" start="2026-04-28T11:21:35.788354" elapsed="0.856124"/>
+</kw>
+<kw name="Select Country">
+<kw name="Select Options By" owner="Browser">
+<msg time="2026-04-28T11:21:36.647576" level="INFO">Selects the option(s) 7 by attribute SelectAttribute.index from element id=country.</msg>
+<arg>${Country_ddl}</arg>
+<arg>index</arg>
+<arg>7</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Selects options from select element found by ``selector``.</doc>
+<status status="PASS" start="2026-04-28T11:21:36.646131" elapsed="0.058455"/>
+</kw>
+<status status="PASS" start="2026-04-28T11:21:36.645015" elapsed="0.059877"/>
+</kw>
+<kw name="Input Account Type">
+<kw name="Select Options By" owner="Browser">
+<msg time="2026-04-28T11:21:36.707215" level="INFO">Selects the option(s) 1 by attribute SelectAttribute.index from element id=account.</msg>
+<arg>${Account.type_ddl}</arg>
+<arg>index</arg>
+<arg>1</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Selects options from select element found by ``selector``.</doc>
+<status status="PASS" start="2026-04-28T11:21:36.706337" elapsed="0.017180"/>
+</kw>
+<status status="PASS" start="2026-04-28T11:21:36.705420" elapsed="0.018462"/>
+</kw>
+<kw name="Input Email">
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-04-28T11:21:36.726279" level="INFO">Fills the text 'qa_testers@qabrains.com' in the given field.</msg>
+<arg>${EmailReg_txt}</arg>
+<arg>${email}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-04-28T11:21:36.725337" elapsed="0.014622"/>
+</kw>
+<status status="PASS" start="2026-04-28T11:21:36.724418" elapsed="0.015875"/>
+</kw>
+<kw name="Input pass">
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-04-28T11:21:36.742967" level="INFO">Fills the text 'Password123' in the given field.</msg>
+<arg>${PassReg_txt}</arg>
+<arg>${pass}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-04-28T11:21:36.741819" elapsed="0.014646"/>
+</kw>
+<status status="PASS" start="2026-04-28T11:21:36.740778" elapsed="0.016056"/>
+</kw>
+<kw name="Confirm Pass">
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-04-28T11:21:36.759329" level="INFO">Fills the text 'Password123' in the given field.</msg>
+<arg>${PassconRge_txt}</arg>
+<arg>${pass}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-04-28T11:21:36.758162" elapsed="0.015532"/>
+</kw>
+<status status="PASS" start="2026-04-28T11:21:36.757320" elapsed="0.016711"/>
+</kw>
+<kw name="Click SIGNUP">
+<kw name="Click" owner="Browser">
+<msg time="2026-04-28T11:21:36.776719" level="INFO">Clicks the element 'css=[data-slot="button"]'.</msg>
+<arg>${Signup_btn}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-04-28T11:21:36.775609" elapsed="0.042071"/>
+</kw>
+<status status="PASS" start="2026-04-28T11:21:36.774533" elapsed="0.043531"/>
+</kw>
+<msg time="2026-04-28T11:21:36.845680" level="INFO">Switching context to context=6ecec9ad-bcac-48dd-bf92-9e25cc4dc94c in CURRENT</msg>
+<msg time="2026-04-28T11:21:36.856703" level="INFO">Successfully changed active context: context=6ecec9ad-bcac-48dd-bf92-9e25cc4dc94c</msg>
+<msg time="2026-04-28T11:21:36.962644" level="INFO">Successfully closed Context</msg>
+<tag>positive</tag>
+<status status="PASS" start="2026-04-28T11:21:30.053439" elapsed="6.765294"/>
+</test>
+<doc>A test suite for valid login.
+
+Keywords are imported from the resource file</doc>
+<status status="PASS" start="2026-04-28T11:21:29.795015" elapsed="7.169248"/>
+</suite>
+<status status="PASS" start="2026-04-28T11:21:29.791355" elapsed="7.198275"/>
+</suite>
+<status status="PASS" start="2026-04-28T11:21:29.766627" elapsed="7.336200"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="1" fail="0" skip="0">positive</stat>
+</tag>
+<suite>
+<stat name="TestAutomateFor kong tem now tum" id="s1" pass="1" fail="0" skip="0">TestAutomateFor kong tem now tum</stat>
+<stat name="Testcases" id="s1-s1" pass="1" fail="0" skip="0">TestAutomateFor kong tem now tum.Testcases</stat>
+<stat name="TC001all" id="s1-s1-s1" pass="1" fail="0" skip="0">TestAutomateFor kong tem now tum.Testcases.TC001all</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

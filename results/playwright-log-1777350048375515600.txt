@@ -1,0 +1,71 @@
+{"level":30,"time":"2026-04-28T04:20:49.504Z","pid":20980,"hostname":"BCH25NB-021","msg":"Listening on 127.0.0.1:58203"}
+(node:20980) DeprecationWarning: Calling start() is no longer necessary. It can be safely omitted.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+{"level":30,"time":"2026-04-28T04:20:49.889Z","pid":20980,"hostname":"BCH25NB-021","msg":"Start of node method newBrowser"}
+{"level":30,"time":"2026-04-28T04:20:50.288Z","pid":20980,"hostname":"BCH25NB-021","msg":"Adding browser to stack: chromium, version: 140.0.7339.16"}
+{"level":30,"time":"2026-04-28T04:20:50.289Z","pid":20980,"hostname":"BCH25NB-021","msg":"End of node method newBrowser"}
+{"level":30,"time":"2026-04-28T04:20:50.289Z","pid":20980,"hostname":"BCH25NB-021","msg":"Adding 0 contexts to browser"}
+{"level":30,"time":"2026-04-28T04:20:50.297Z","pid":20980,"hostname":"BCH25NB-021","msg":"Start of node method newContext"}
+{"level":30,"time":"2026-04-28T04:20:50.297Z","pid":20980,"hostname":"BCH25NB-021","msg":"Creating new context with options: {\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":null}"}
+{"level":30,"time":"2026-04-28T04:20:50.297Z","pid":20980,"hostname":"BCH25NB-021","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@9bb9c8acf5ac72a32b055726e8a98025\"},\"headless\":false,\"_contextStack\":[],\"id\":\"browser=1603d80c-6732-4749-8a87-1a621186150c\"}"}
+{"level":30,"time":"2026-04-28T04:20:50.297Z","pid":20980,"hostname":"BCH25NB-021","msg":"Trace file: "}
+{"level":30,"time":"2026-04-28T04:20:50.312Z","pid":20980,"hostname":"BCH25NB-021","msg":"Setting default timeout for context context=8caf94f5-e5d6-4b70-8aaf-2722c8c23843 to 10000"}
+{"level":30,"time":"2026-04-28T04:20:50.313Z","pid":20980,"hostname":"BCH25NB-021","msg":"End of node method newContext"}
+{"level":30,"time":"2026-04-28T04:20:50.313Z","pid":20980,"hostname":"BCH25NB-021","msg":"Changed active context: context=8caf94f5-e5d6-4b70-8aaf-2722c8c23843"}
+{"level":30,"time":"2026-04-28T04:20:50.319Z","pid":20980,"hostname":"BCH25NB-021","msg":"Start of node method newPage"}
+{"level":30,"time":"2026-04-28T04:20:50.319Z","pid":20980,"hostname":"BCH25NB-021","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@9bb9c8acf5ac72a32b055726e8a98025\"},\"headless\":false,\"_contextStack\":[{\"id\":\"context=8caf94f5-e5d6-4b70-8aaf-2722c8c23843\",\"c\":{\"_type\":\"BrowserContext\",\"_guid\":\"browser-context@4955394d4d218b3ab2dc0c62d7246222\"},\"pageStack\":[],\"options\":{\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":null},\"traceFile\":\"\"}],\"id\":\"browser=1603d80c-6732-4749-8a87-1a621186150c\"}"}
+{"level":30,"time":"2026-04-28T04:20:50.830Z","pid":20980,"hostname":"BCH25NB-021","msg":"Video path: undefined"}
+{"level":30,"time":"2026-04-28T04:20:50.830Z","pid":20980,"hostname":"BCH25NB-021","msg":"Changed active page"}
+{"level":30,"time":"2026-04-28T04:20:51.908Z","pid":20980,"hostname":"BCH25NB-021","msg":"Removed page=0752b0da-b946-44df-b4bc-ce3a89bf30f3 from context=8caf94f5-e5d6-4b70-8aaf-2722c8c23843 page stack"}
+{"level":30,"time":"2026-04-28T04:20:51.909Z","pid":20980,"hostname":"BCH25NB-021","msg":"Error of node method  newPage"}
+================= Original suppressed error =================
+page.goto: Target page, context or browser has been closed
+Call log:
+[2m  - navigating to "https://qabrains.com/practice-site", waiting until "load"[22m
+
+    at newPage (C:\Users\Chitsanucha.Su\Documents\My project Automate test\Lib\site-packages\Browser\wrapper\index.js:12572:18)
+    at async PlaywrightServer.newPage (C:\Users\Chitsanucha.Su\Documents\My project Automate test\Lib\site-packages\Browser\wrapper\index.js:13137:28)
+=============================================================
+{"level":30,"time":"2026-04-28T04:20:51.922Z","pid":20980,"hostname":"BCH25NB-021","msg":"Start of node method takeScreenshot"}
+================= Original suppressed error =================
+Error: Tried to take screenshot, but no page was open.
+    at exists (C:\Users\Chitsanucha.Su\Documents\My project Automate test\Lib\site-packages\Browser\wrapper\index.js:10725:11)
+    at takeScreenshot (C:\Users\Chitsanucha.Su\Documents\My project Automate test\Lib\site-packages\Browser\wrapper\index.js:10769:3)
+    at PlaywrightServer.takeScreenshot (C:\Users\Chitsanucha.Su\Documents\My project Automate test\Lib\site-packages\Browser\wrapper\index.js:13137:34)
+    at Object.onReceiveHalfClose (C:\Users\Chitsanucha.Su\Documents\My project Automate test\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1461:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Chitsanucha.Su\Documents\My project Automate test\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:575:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Chitsanucha.Su\Documents\My project Automate test\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:615:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Chitsanucha.Su\Documents\My project Automate test\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:382:18)
+    at ServerHttp2Stream.emit (node:events:520:35)
+    at endReadableNT (node:internal/streams/readable:1701:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+=============================================================
+{"level":30,"time":"2026-04-28T04:20:51.923Z","pid":20980,"hostname":"BCH25NB-021","msg":"Error of node method  takeScreenshot"}
+{"level":30,"time":"2026-04-28T04:20:52.022Z","pid":20980,"hostname":"BCH25NB-021","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-04-28T04:20:52.023Z","pid":20980,"hostname":"BCH25NB-021","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-04-28T04:20:52.029Z","pid":20980,"hostname":"BCH25NB-021","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-04-28T04:20:52.030Z","pid":20980,"hostname":"BCH25NB-021","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-04-28T04:20:52.035Z","pid":20980,"hostname":"BCH25NB-021","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-04-28T04:20:52.036Z","pid":20980,"hostname":"BCH25NB-021","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-04-28T04:20:52.050Z","pid":20980,"hostname":"BCH25NB-021","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-04-28T04:20:52.050Z","pid":20980,"hostname":"BCH25NB-021","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-04-28T04:20:52.057Z","pid":20980,"hostname":"BCH25NB-021","msg":"Changed active context: context=8caf94f5-e5d6-4b70-8aaf-2722c8c23843"}
+{"level":30,"time":"2026-04-28T04:20:52.062Z","pid":20980,"hostname":"BCH25NB-021","msg":"Start of node method closeContext"}
+{"level":30,"time":"2026-04-28T04:20:52.082Z","pid":20980,"hostname":"BCH25NB-021","msg":"End of node method closeContext"}
+{"level":30,"time":"2026-04-28T04:20:52.207Z","pid":20980,"hostname":"BCH25NB-021","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-04-28T04:20:52.207Z","pid":20980,"hostname":"BCH25NB-021","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-04-28T04:20:52.215Z","pid":20980,"hostname":"BCH25NB-021","msg":"Start of node method switchBrowser"}
+{"level":30,"time":"2026-04-28T04:20:52.215Z","pid":20980,"hostname":"BCH25NB-021","msg":"End of node method switchBrowser"}
+{"level":30,"time":"2026-04-28T04:20:52.225Z","pid":20980,"hostname":"BCH25NB-021","msg":"Start of node method newContext"}
+{"level":30,"time":"2026-04-28T04:20:52.226Z","pid":20980,"hostname":"BCH25NB-021","msg":"Creating new context with options: {\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":null}"}
+{"level":30,"time":"2026-04-28T04:20:52.226Z","pid":20980,"hostname":"BCH25NB-021","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@9bb9c8acf5ac72a32b055726e8a98025\"},\"headless\":false,\"_contextStack\":[],\"id\":\"browser=1603d80c-6732-4749-8a87-1a621186150c\"}"}
+{"level":30,"time":"2026-04-28T04:20:52.226Z","pid":20980,"hostname":"BCH25NB-021","msg":"Trace file: "}
+{"level":30,"time":"2026-04-28T04:20:52.237Z","pid":20980,"hostname":"BCH25NB-021","msg":"Setting default timeout for context context=70f8aa55-6e1c-43fa-96d7-0af2e6ce97c1 to 10000"}
+{"level":30,"time":"2026-04-28T04:20:52.238Z","pid":20980,"hostname":"BCH25NB-021","msg":"End of node method newContext"}
+{"level":30,"time":"2026-04-28T04:20:52.238Z","pid":20980,"hostname":"BCH25NB-021","msg":"Changed active context: context=70f8aa55-6e1c-43fa-96d7-0af2e6ce97c1"}
+{"level":30,"time":"2026-04-28T04:20:52.246Z","pid":20980,"hostname":"BCH25NB-021","msg":"Start of node method newPage"}
+{"level":30,"time":"2026-04-28T04:20:52.247Z","pid":20980,"hostname":"BCH25NB-021","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@9bb9c8acf5ac72a32b055726e8a98025\"},\"headless\":false,\"_contextStack\":[{\"id\":\"context=70f8aa55-6e1c-43fa-96d7-0af2e6ce97c1\",\"c\":{\"_type\":\"BrowserContext\",\"_guid\":\"browser-context@d37d003d2f0a9456cb1f2420128adcc1\"},\"pageStack\":[],\"options\":{\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":null},\"traceFile\":\"\"}],\"id\":\"browser=1603d80c-6732-4749-8a87-1a621186150c\"}"}
+{"level":30,"time":"2026-04-28T04:20:52.656Z","pid":20980,"hostname":"BCH25NB-021","msg":"Video path: undefined"}
+{"level":30,"time":"2026-04-28T04:20:52.657Z","pid":20980,"hostname":"BCH25NB-021","msg":"Changed active page"}
+{"level":30,"time":"2026-04-28T04:20:54.379Z","pid":20980,"hostname":"BCH25NB-021","msg":"End of node method newPage"}
+{"level":30,"time":"2026-04-28T04:20:54.584Z","pid":20980,"hostname":"BCH25NB-021","msg":"Removed page=58f01921-702a-4195-9da3-24fad15d973e from context=70f8aa55-6e1c-43fa-96d7-0af2e6ce97c1 page stack"}

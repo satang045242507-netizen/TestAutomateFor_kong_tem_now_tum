@@ -1,0 +1,132 @@
+{"level":30,"time":"2026-03-13T09:05:57.874Z","pid":35640,"hostname":"BCH25NB-021","msg":"Listening on 127.0.0.1:53587"}
+(node:35640) DeprecationWarning: Calling start() is no longer necessary. It can be safely omitted.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+{"level":30,"time":"2026-03-13T09:05:57.976Z","pid":35640,"hostname":"BCH25NB-021","msg":"Start of node method newBrowser"}
+{"level":30,"time":"2026-03-13T09:05:58.493Z","pid":35640,"hostname":"BCH25NB-021","msg":"Adding browser to stack: chromium, version: 140.0.7339.16"}
+{"level":30,"time":"2026-03-13T09:05:58.494Z","pid":35640,"hostname":"BCH25NB-021","msg":"End of node method newBrowser"}
+{"level":30,"time":"2026-03-13T09:05:58.493Z","pid":35640,"hostname":"BCH25NB-021","msg":"Adding 0 contexts to browser"}
+{"level":30,"time":"2026-03-13T09:05:58.505Z","pid":35640,"hostname":"BCH25NB-021","msg":"Start of node method newContext"}
+{"level":30,"time":"2026-03-13T09:05:58.506Z","pid":35640,"hostname":"BCH25NB-021","msg":"Creating new context with options: {\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":null}"}
+{"level":30,"time":"2026-03-13T09:05:58.506Z","pid":35640,"hostname":"BCH25NB-021","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@9afb0abe531d242eb3a7aa7dda69b2b9\"},\"headless\":false,\"_contextStack\":[],\"id\":\"browser=4a431042-0895-432f-92ba-8f6a25f6982d\"}"}
+{"level":30,"time":"2026-03-13T09:05:58.506Z","pid":35640,"hostname":"BCH25NB-021","msg":"Trace file: "}
+{"level":30,"time":"2026-03-13T09:05:58.523Z","pid":35640,"hostname":"BCH25NB-021","msg":"Setting default timeout for context context=8a62d1e9-3465-4370-8cea-50f327b919dd to 10000"}
+{"level":30,"time":"2026-03-13T09:05:58.524Z","pid":35640,"hostname":"BCH25NB-021","msg":"End of node method newContext"}
+{"level":30,"time":"2026-03-13T09:05:58.524Z","pid":35640,"hostname":"BCH25NB-021","msg":"Changed active context: context=8a62d1e9-3465-4370-8cea-50f327b919dd"}
+{"level":30,"time":"2026-03-13T09:05:58.532Z","pid":35640,"hostname":"BCH25NB-021","msg":"Start of node method newPage"}
+{"level":30,"time":"2026-03-13T09:05:58.532Z","pid":35640,"hostname":"BCH25NB-021","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@9afb0abe531d242eb3a7aa7dda69b2b9\"},\"headless\":false,\"_contextStack\":[{\"id\":\"context=8a62d1e9-3465-4370-8cea-50f327b919dd\",\"c\":{\"_type\":\"BrowserContext\",\"_guid\":\"browser-context@f596cdc94c22d3728fd51c491490f369\"},\"pageStack\":[],\"options\":{\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":null},\"traceFile\":\"\"}],\"id\":\"browser=4a431042-0895-432f-92ba-8f6a25f6982d\"}"}
+{"level":30,"time":"2026-03-13T09:05:59.010Z","pid":35640,"hostname":"BCH25NB-021","msg":"Video path: undefined"}
+{"level":30,"time":"2026-03-13T09:05:59.010Z","pid":35640,"hostname":"BCH25NB-021","msg":"Changed active page"}
+{"level":30,"time":"2026-03-13T09:05:59.817Z","pid":35640,"hostname":"BCH25NB-021","msg":"End of node method newPage"}
+{"level":30,"time":"2026-03-13T09:05:59.827Z","pid":35640,"hostname":"BCH25NB-021","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-13T09:05:59.828Z","pid":35640,"hostname":"BCH25NB-021","msg":"Strict mode is disabled, return first Locator: css=[placeholder=\"กรอกรหัสเข้าใช้ระบบ\"] in page."}
+{"level":30,"time":"2026-03-13T09:05:59.884Z","pid":35640,"hostname":"BCH25NB-021","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-13T09:05:59.892Z","pid":35640,"hostname":"BCH25NB-021","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-13T09:05:59.892Z","pid":35640,"hostname":"BCH25NB-021","msg":"Strict mode is disabled, return first Locator: css=[formcontrolname=\"password\"] in page."}
+{"level":30,"time":"2026-03-13T09:05:59.910Z","pid":35640,"hostname":"BCH25NB-021","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-13T09:05:59.918Z","pid":35640,"hostname":"BCH25NB-021","msg":"Start of node method click"}
+{"level":30,"time":"2026-03-13T09:05:59.919Z","pid":35640,"hostname":"BCH25NB-021","msg":"Strict mode is disabled, return first Locator: css=button[type=\"submit\"] in page."}
+{"level":30,"time":"2026-03-13T09:06:00.047Z","pid":35640,"hostname":"BCH25NB-021","msg":"End of node method click"}
+{"level":30,"time":"2026-03-13T09:06:00.055Z","pid":35640,"hostname":"BCH25NB-021","msg":"Start of node method click"}
+{"level":30,"time":"2026-03-13T09:06:00.055Z","pid":35640,"hostname":"BCH25NB-021","msg":"Strict mode is disabled, return first Locator: css=a[href=\"/setting/users\"] in page."}
+{"level":30,"time":"2026-03-13T09:06:02.270Z","pid":35640,"hostname":"BCH25NB-021","msg":"End of node method click"}
+{"level":30,"time":"2026-03-13T09:06:02.279Z","pid":35640,"hostname":"BCH25NB-021","msg":"Start of node method click"}
+{"level":30,"time":"2026-03-13T09:06:02.279Z","pid":35640,"hostname":"BCH25NB-021","msg":"Strict mode is disabled, return first Locator: css=button:has-text(\" เพิ่มพนักงานใหม่ \") in page."}
+{"level":30,"time":"2026-03-13T09:06:02.392Z","pid":35640,"hostname":"BCH25NB-021","msg":"End of node method click"}
+{"level":30,"time":"2026-03-13T09:06:02.406Z","pid":35640,"hostname":"BCH25NB-021","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-13T09:06:02.406Z","pid":35640,"hostname":"BCH25NB-021","msg":"Strict mode is disabled, return first Locator: css=[formcontrolname=\"code\"] in page."}
+{"level":30,"time":"2026-03-13T09:06:02.427Z","pid":35640,"hostname":"BCH25NB-021","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-13T09:06:02.433Z","pid":35640,"hostname":"BCH25NB-021","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-13T09:06:02.434Z","pid":35640,"hostname":"BCH25NB-021","msg":"Strict mode is disabled, return first Locator: css=[formcontrolname=\"firstName\"] in page."}
+{"level":30,"time":"2026-03-13T09:06:02.462Z","pid":35640,"hostname":"BCH25NB-021","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-13T09:06:02.470Z","pid":35640,"hostname":"BCH25NB-021","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-13T09:06:02.471Z","pid":35640,"hostname":"BCH25NB-021","msg":"Strict mode is disabled, return first Locator: css=[formcontrolname=\"lastName\"] in page."}
+{"level":30,"time":"2026-03-13T09:06:02.499Z","pid":35640,"hostname":"BCH25NB-021","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-13T09:06:02.506Z","pid":35640,"hostname":"BCH25NB-021","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-13T09:06:02.506Z","pid":35640,"hostname":"BCH25NB-021","msg":"Strict mode is disabled, return first Locator: css=[formcontrolname=\"phone\"] in page."}
+{"level":30,"time":"2026-03-13T09:06:02.535Z","pid":35640,"hostname":"BCH25NB-021","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-13T09:06:02.542Z","pid":35640,"hostname":"BCH25NB-021","msg":"Start of node method click"}
+{"level":30,"time":"2026-03-13T09:06:02.542Z","pid":35640,"hostname":"BCH25NB-021","msg":"Strict mode is disabled, return first Locator: css=[id=\"branchId\"] in page."}
+{"level":30,"time":"2026-03-13T09:06:02.685Z","pid":35640,"hostname":"BCH25NB-021","msg":"End of node method click"}
+{"level":30,"time":"2026-03-13T09:06:02.694Z","pid":35640,"hostname":"BCH25NB-021","msg":"Start of node method click"}
+{"level":30,"time":"2026-03-13T09:06:02.694Z","pid":35640,"hostname":"BCH25NB-021","msg":"Strict mode is disabled, return first Locator: css=span:has-text(\" Bangkok Chain Hospital Pub \") in page."}
+{"level":30,"time":"2026-03-13T09:06:02.882Z","pid":35640,"hostname":"BCH25NB-021","msg":"End of node method click"}
+{"level":30,"time":"2026-03-13T09:06:02.892Z","pid":35640,"hostname":"BCH25NB-021","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-13T09:06:02.892Z","pid":35640,"hostname":"BCH25NB-021","msg":"Strict mode is disabled, return first Locator: css=[formcontrolname=\"userName\"] in page."}
+{"level":30,"time":"2026-03-13T09:06:02.941Z","pid":35640,"hostname":"BCH25NB-021","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-13T09:06:02.949Z","pid":35640,"hostname":"BCH25NB-021","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-13T09:06:02.949Z","pid":35640,"hostname":"BCH25NB-021","msg":"Strict mode is disabled, return first Locator: css=[formcontrolname=\"password\"] in page."}
+{"level":30,"time":"2026-03-13T09:06:03.008Z","pid":35640,"hostname":"BCH25NB-021","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-13T09:06:03.015Z","pid":35640,"hostname":"BCH25NB-021","msg":"Start of node method click"}
+{"level":30,"time":"2026-03-13T09:06:03.016Z","pid":35640,"hostname":"BCH25NB-021","msg":"Strict mode is disabled, return first Locator: css=[id=\"departmentId\"] in page."}
+{"level":30,"time":"2026-03-13T09:06:03.126Z","pid":35640,"hostname":"BCH25NB-021","msg":"End of node method click"}
+{"level":30,"time":"2026-03-13T09:06:03.134Z","pid":35640,"hostname":"BCH25NB-021","msg":"Start of node method click"}
+{"level":30,"time":"2026-03-13T09:06:03.134Z","pid":35640,"hostname":"BCH25NB-021","msg":"Strict mode is disabled, return first Locator: css=span.break-words.whitespace-normal.text-sm:has-text(\"Marketing\") in page."}
+{"level":30,"time":"2026-03-13T09:06:03.227Z","pid":35640,"hostname":"BCH25NB-021","msg":"End of node method click"}
+{"level":30,"time":"2026-03-13T09:06:03.235Z","pid":35640,"hostname":"BCH25NB-021","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-13T09:06:03.235Z","pid":35640,"hostname":"BCH25NB-021","msg":"Strict mode is disabled, return first Locator: css=[formcontrolname=\"confirmPassword\"] in page."}
+{"level":30,"time":"2026-03-13T09:06:03.272Z","pid":35640,"hostname":"BCH25NB-021","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-13T09:06:03.281Z","pid":35640,"hostname":"BCH25NB-021","msg":"Reading multiplepart uploadFileBySelector"}
+{"level":30,"time":"2026-03-13T09:06:03.282Z","pid":35640,"hostname":"BCH25NB-021","msg":"Strict mode is disabled, return first Locator: css=[formcontrolname=\"file\"] in page."}
+{"level":30,"time":"2026-03-13T09:06:03.282Z","pid":35640,"hostname":"BCH25NB-021","msg":"Uploading file(s) C:\\Users\\Chitsanucha.Su\\Documents\\attachment (2).jpg to css=[formcontrolname=\"file\"]"}
+{"level":30,"time":"2026-03-13T09:06:03.311Z","pid":35640,"hostname":"BCH25NB-021","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-13T09:06:03.312Z","pid":35640,"hostname":"BCH25NB-021","msg":"Strict mode is disabled, return first Locator: css=.form-control > [formcontrolname=\"email\"] in page."}
+{"level":30,"time":"2026-03-13T09:06:03.365Z","pid":35640,"hostname":"BCH25NB-021","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-13T09:06:03.371Z","pid":35640,"hostname":"BCH25NB-021","msg":"Start of node method click"}
+{"level":30,"time":"2026-03-13T09:06:03.371Z","pid":35640,"hostname":"BCH25NB-021","msg":"Strict mode is disabled, return first Locator: css=[id=\"positionId\"] in page."}
+{"level":30,"time":"2026-03-13T09:06:03.502Z","pid":35640,"hostname":"BCH25NB-021","msg":"End of node method click"}
+{"level":30,"time":"2026-03-13T09:06:03.510Z","pid":35640,"hostname":"BCH25NB-021","msg":"Start of node method click"}
+{"level":30,"time":"2026-03-13T09:06:03.510Z","pid":35640,"hostname":"BCH25NB-021","msg":"Strict mode is disabled, return first Locator: css=span:has-text(\" Aditor \") in page."}
+{"level":30,"time":"2026-03-13T09:06:03.614Z","pid":35640,"hostname":"BCH25NB-021","msg":"End of node method click"}
+{"level":30,"time":"2026-03-13T09:06:03.622Z","pid":35640,"hostname":"BCH25NB-021","msg":"Start of node method click"}
+{"level":30,"time":"2026-03-13T09:06:03.622Z","pid":35640,"hostname":"BCH25NB-021","msg":"Strict mode is disabled, return first Locator: css=[type=\"submit\"] in page."}
+{"level":30,"time":"2026-03-13T09:06:04.098Z","pid":35640,"hostname":"BCH25NB-021","msg":"End of node method click"}
+{"level":30,"time":"2026-03-13T09:06:04.106Z","pid":35640,"hostname":"BCH25NB-021","msg":"Start of node method click"}
+{"level":30,"time":"2026-03-13T09:06:04.106Z","pid":35640,"hostname":"BCH25NB-021","msg":"Strict mode is disabled, return first Locator: css=button:has-text(\" เพิ่มพนักงานใหม่ \") in page."}
+{"level":30,"time":"2026-03-13T09:06:10.408Z","pid":35640,"hostname":"BCH25NB-021","msg":"Removed page=06f8e8dc-d4ce-4997-8e37-499559e5d919 from context=8a62d1e9-3465-4370-8cea-50f327b919dd page stack"}
+{"level":40,"time":"2026-03-13T09:06:10.410Z","pid":35640,"hostname":"BCH25NB-021","msg":"Supress locator.click: Target page, context or browser has been closed error"}
+{"level":30,"time":"2026-03-13T09:06:10.410Z","pid":35640,"hostname":"BCH25NB-021","msg":"End of node method click"}
+{"level":30,"time":"2026-03-13T09:06:10.425Z","pid":35640,"hostname":"BCH25NB-021","msg":"Start of node method fillText"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Chitsanucha.Su\Documents\My project Automate test\Lib\site-packages\Browser\wrapper\index.js:10725:11)
+    at findLocator (C:\Users\Chitsanucha.Su\Documents\My project Automate test\Lib\site-packages\Browser\wrapper\index.js:10682:3)
+    at fillText (C:\Users\Chitsanucha.Su\Documents\My project Automate test\Lib\site-packages\Browser\wrapper\index.js:11849:25)
+    at PlaywrightServer.fillText (C:\Users\Chitsanucha.Su\Documents\My project Automate test\Lib\site-packages\Browser\wrapper\index.js:13137:34)
+    at Object.onReceiveHalfClose (C:\Users\Chitsanucha.Su\Documents\My project Automate test\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1461:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Chitsanucha.Su\Documents\My project Automate test\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:575:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Chitsanucha.Su\Documents\My project Automate test\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:615:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Chitsanucha.Su\Documents\My project Automate test\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:382:18)
+    at ServerHttp2Stream.emit (node:events:520:35)
+    at endReadableNT (node:internal/streams/readable:1701:12)
+=============================================================
+{"level":30,"time":"2026-03-13T09:06:10.426Z","pid":35640,"hostname":"BCH25NB-021","msg":"Error of node method  fillText"}
+{"level":30,"time":"2026-03-13T09:06:10.437Z","pid":35640,"hostname":"BCH25NB-021","msg":"Start of node method takeScreenshot"}
+================= Original suppressed error =================
+Error: Tried to take screenshot, but no page was open.
+    at exists (C:\Users\Chitsanucha.Su\Documents\My project Automate test\Lib\site-packages\Browser\wrapper\index.js:10725:11)
+    at takeScreenshot (C:\Users\Chitsanucha.Su\Documents\My project Automate test\Lib\site-packages\Browser\wrapper\index.js:10769:3)
+    at PlaywrightServer.takeScreenshot (C:\Users\Chitsanucha.Su\Documents\My project Automate test\Lib\site-packages\Browser\wrapper\index.js:13137:34)
+    at Object.onReceiveHalfClose (C:\Users\Chitsanucha.Su\Documents\My project Automate test\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1461:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Chitsanucha.Su\Documents\My project Automate test\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:575:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Chitsanucha.Su\Documents\My project Automate test\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:615:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Chitsanucha.Su\Documents\My project Automate test\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:382:18)
+    at ServerHttp2Stream.emit (node:events:520:35)
+    at endReadableNT (node:internal/streams/readable:1701:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+=============================================================
+{"level":30,"time":"2026-03-13T09:06:10.437Z","pid":35640,"hostname":"BCH25NB-021","msg":"Error of node method  takeScreenshot"}
+{"level":30,"time":"2026-03-13T09:06:10.488Z","pid":35640,"hostname":"BCH25NB-021","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-13T09:06:10.488Z","pid":35640,"hostname":"BCH25NB-021","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-13T09:06:10.490Z","pid":35640,"hostname":"BCH25NB-021","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-13T09:06:10.490Z","pid":35640,"hostname":"BCH25NB-021","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-13T09:06:10.493Z","pid":35640,"hostname":"BCH25NB-021","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-13T09:06:10.493Z","pid":35640,"hostname":"BCH25NB-021","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-13T09:06:10.497Z","pid":35640,"hostname":"BCH25NB-021","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-13T09:06:10.497Z","pid":35640,"hostname":"BCH25NB-021","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-13T09:06:10.499Z","pid":35640,"hostname":"BCH25NB-021","msg":"Changed active context: context=8a62d1e9-3465-4370-8cea-50f327b919dd"}
+{"level":30,"time":"2026-03-13T09:06:10.501Z","pid":35640,"hostname":"BCH25NB-021","msg":"Start of node method closeContext"}
+{"level":30,"time":"2026-03-13T09:06:10.511Z","pid":35640,"hostname":"BCH25NB-021","msg":"End of node method closeContext"}
+{"level":30,"time":"2026-03-13T09:06:10.669Z","pid":35640,"hostname":"BCH25NB-021","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-13T09:06:10.669Z","pid":35640,"hostname":"BCH25NB-021","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-13T09:06:11.738Z","pid":35640,"hostname":"BCH25NB-021","msg":"Start of node method closeAllBrowsers"}
+{"level":30,"time":"2026-03-13T09:06:11.988Z","pid":35640,"hostname":"BCH25NB-021","msg":"End of node method closeAllBrowsers"}

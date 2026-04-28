@@ -1,0 +1,52 @@
+{"level":30,"time":"2026-03-13T08:17:44.527Z","pid":108100,"hostname":"BCH25NB-021","msg":"Listening on 127.0.0.1:60564"}
+(node:108100) DeprecationWarning: Calling start() is no longer necessary. It can be safely omitted.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+{"level":30,"time":"2026-03-13T08:17:45.000Z","pid":108100,"hostname":"BCH25NB-021","msg":"Start of node method newBrowser"}
+{"level":30,"time":"2026-03-13T08:17:45.403Z","pid":108100,"hostname":"BCH25NB-021","msg":"Adding browser to stack: chromium, version: 140.0.7339.16"}
+{"level":30,"time":"2026-03-13T08:17:45.404Z","pid":108100,"hostname":"BCH25NB-021","msg":"End of node method newBrowser"}
+{"level":30,"time":"2026-03-13T08:17:45.404Z","pid":108100,"hostname":"BCH25NB-021","msg":"Adding 0 contexts to browser"}
+{"level":30,"time":"2026-03-13T08:17:45.414Z","pid":108100,"hostname":"BCH25NB-021","msg":"Start of node method newContext"}
+{"level":30,"time":"2026-03-13T08:17:45.415Z","pid":108100,"hostname":"BCH25NB-021","msg":"Creating new context with options: {\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":null}"}
+{"level":30,"time":"2026-03-13T08:17:45.415Z","pid":108100,"hostname":"BCH25NB-021","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@bdeb071c6396b61b30c31058838d200a\"},\"headless\":false,\"_contextStack\":[],\"id\":\"browser=258c048d-748d-460d-850c-b884061fc748\"}"}
+{"level":30,"time":"2026-03-13T08:17:45.415Z","pid":108100,"hostname":"BCH25NB-021","msg":"Trace file: "}
+{"level":30,"time":"2026-03-13T08:17:45.428Z","pid":108100,"hostname":"BCH25NB-021","msg":"Setting default timeout for context context=f0bcb708-497a-4f7f-a10a-479e5f14ecec to 10000"}
+{"level":30,"time":"2026-03-13T08:17:45.429Z","pid":108100,"hostname":"BCH25NB-021","msg":"End of node method newContext"}
+{"level":30,"time":"2026-03-13T08:17:45.428Z","pid":108100,"hostname":"BCH25NB-021","msg":"Changed active context: context=f0bcb708-497a-4f7f-a10a-479e5f14ecec"}
+{"level":30,"time":"2026-03-13T08:17:45.434Z","pid":108100,"hostname":"BCH25NB-021","msg":"Start of node method newPage"}
+{"level":30,"time":"2026-03-13T08:17:45.434Z","pid":108100,"hostname":"BCH25NB-021","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@bdeb071c6396b61b30c31058838d200a\"},\"headless\":false,\"_contextStack\":[{\"id\":\"context=f0bcb708-497a-4f7f-a10a-479e5f14ecec\",\"c\":{\"_type\":\"BrowserContext\",\"_guid\":\"browser-context@bfe60efea5202d46d6780cd751911a46\"},\"pageStack\":[],\"options\":{\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":null},\"traceFile\":\"\"}],\"id\":\"browser=258c048d-748d-460d-850c-b884061fc748\"}"}
+{"level":30,"time":"2026-03-13T08:17:45.821Z","pid":108100,"hostname":"BCH25NB-021","msg":"Video path: undefined"}
+{"level":30,"time":"2026-03-13T08:17:45.821Z","pid":108100,"hostname":"BCH25NB-021","msg":"Changed active page"}
+{"level":30,"time":"2026-03-13T08:17:46.419Z","pid":108100,"hostname":"BCH25NB-021","msg":"End of node method newPage"}
+{"level":30,"time":"2026-03-13T08:17:46.428Z","pid":108100,"hostname":"BCH25NB-021","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-13T08:17:46.429Z","pid":108100,"hostname":"BCH25NB-021","msg":"Strict mode is disabled, return first Locator: css=[placeholder=\"กรอกรหัสเข้าใช้ระบบ\"] in page."}
+{"level":30,"time":"2026-03-13T08:17:46.465Z","pid":108100,"hostname":"BCH25NB-021","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-13T08:17:46.470Z","pid":108100,"hostname":"BCH25NB-021","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-13T08:17:46.470Z","pid":108100,"hostname":"BCH25NB-021","msg":"Strict mode is disabled, return first Locator: css=[formcontrolname=\"password\"] in page."}
+{"level":30,"time":"2026-03-13T08:17:46.484Z","pid":108100,"hostname":"BCH25NB-021","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-13T08:17:46.489Z","pid":108100,"hostname":"BCH25NB-021","msg":"Start of node method click"}
+{"level":30,"time":"2026-03-13T08:17:46.489Z","pid":108100,"hostname":"BCH25NB-021","msg":"Strict mode is disabled, return first Locator: css=button[type=\"submit\"] in page."}
+{"level":30,"time":"2026-03-13T08:17:46.539Z","pid":108100,"hostname":"BCH25NB-021","msg":"End of node method click"}
+{"level":30,"time":"2026-03-13T08:17:46.546Z","pid":108100,"hostname":"BCH25NB-021","msg":"Start of node method click"}
+{"level":30,"time":"2026-03-13T08:17:46.547Z","pid":108100,"hostname":"BCH25NB-021","msg":"Strict mode is disabled, return first Locator: css=a[href=\"/setting/users\"] in page."}
+{"level":30,"time":"2026-03-13T08:17:48.541Z","pid":108100,"hostname":"BCH25NB-021","msg":"End of node method click"}
+{"level":30,"time":"2026-03-13T08:17:48.548Z","pid":108100,"hostname":"BCH25NB-021","msg":"Start of node method click"}
+{"level":30,"time":"2026-03-13T08:17:48.548Z","pid":108100,"hostname":"BCH25NB-021","msg":"Strict mode is disabled, return first Locator: css=button:has-text(\" เพิ่มพนักงานใหม่ \") in page."}
+{"level":30,"time":"2026-03-13T08:17:48.655Z","pid":108100,"hostname":"BCH25NB-021","msg":"End of node method click"}
+{"level":30,"time":"2026-03-13T08:17:48.697Z","pid":108100,"hostname":"BCH25NB-021","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-13T08:17:48.701Z","pid":108100,"hostname":"BCH25NB-021","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-13T08:17:48.703Z","pid":108100,"hostname":"BCH25NB-021","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-13T08:17:48.705Z","pid":108100,"hostname":"BCH25NB-021","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-13T08:17:48.708Z","pid":108100,"hostname":"BCH25NB-021","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-13T08:17:48.710Z","pid":108100,"hostname":"BCH25NB-021","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-13T08:17:48.714Z","pid":108100,"hostname":"BCH25NB-021","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-13T08:17:48.716Z","pid":108100,"hostname":"BCH25NB-021","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-13T08:17:48.719Z","pid":108100,"hostname":"BCH25NB-021","msg":"Changed active context: context=f0bcb708-497a-4f7f-a10a-479e5f14ecec"}
+{"level":30,"time":"2026-03-13T08:17:48.720Z","pid":108100,"hostname":"BCH25NB-021","msg":"Changing current active page: page=5cba8c2f-340c-4189-9653-6ce137e020fe"}
+{"level":30,"time":"2026-03-13T08:17:48.720Z","pid":108100,"hostname":"BCH25NB-021","msg":"Changed active page"}
+{"level":30,"time":"2026-03-13T08:17:48.725Z","pid":108100,"hostname":"BCH25NB-021","msg":"Start of node method closeContext"}
+{"level":30,"time":"2026-03-13T08:17:48.739Z","pid":108100,"hostname":"BCH25NB-021","msg":"Removed page=3e184f1d-5eff-48f0-b049-ae6111ce0722 from context=f0bcb708-497a-4f7f-a10a-479e5f14ecec page stack"}
+{"level":30,"time":"2026-03-13T08:17:48.789Z","pid":108100,"hostname":"BCH25NB-021","msg":"End of node method closeContext"}
+{"level":30,"time":"2026-03-13T08:17:48.817Z","pid":108100,"hostname":"BCH25NB-021","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-13T08:17:48.817Z","pid":108100,"hostname":"BCH25NB-021","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-13T08:17:50.002Z","pid":108100,"hostname":"BCH25NB-021","msg":"Start of node method closeAllBrowsers"}
+{"level":30,"time":"2026-03-13T08:17:50.180Z","pid":108100,"hostname":"BCH25NB-021","msg":"End of node method closeAllBrowsers"}

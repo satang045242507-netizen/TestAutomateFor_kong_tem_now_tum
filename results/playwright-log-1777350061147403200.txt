@@ -1,0 +1,40 @@
+{"level":30,"time":"2026-04-28T04:21:02.250Z","pid":40324,"hostname":"BCH25NB-021","msg":"Listening on 127.0.0.1:58614"}
+(node:40324) DeprecationWarning: Calling start() is no longer necessary. It can be safely omitted.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+{"level":30,"time":"2026-04-28T04:21:02.615Z","pid":40324,"hostname":"BCH25NB-021","msg":"Start of node method newBrowser"}
+{"level":30,"time":"2026-04-28T04:21:02.966Z","pid":40324,"hostname":"BCH25NB-021","msg":"Adding browser to stack: chromium, version: 140.0.7339.16"}
+{"level":30,"time":"2026-04-28T04:21:02.967Z","pid":40324,"hostname":"BCH25NB-021","msg":"End of node method newBrowser"}
+{"level":30,"time":"2026-04-28T04:21:02.967Z","pid":40324,"hostname":"BCH25NB-021","msg":"Adding 0 contexts to browser"}
+{"level":30,"time":"2026-04-28T04:21:02.976Z","pid":40324,"hostname":"BCH25NB-021","msg":"Start of node method newContext"}
+{"level":30,"time":"2026-04-28T04:21:02.976Z","pid":40324,"hostname":"BCH25NB-021","msg":"Creating new context with options: {\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":null}"}
+{"level":30,"time":"2026-04-28T04:21:02.977Z","pid":40324,"hostname":"BCH25NB-021","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@0ae5548c9e5c985424f53f747e767051\"},\"headless\":false,\"_contextStack\":[],\"id\":\"browser=5d28d774-f137-4713-93e9-5593c51205b7\"}"}
+{"level":30,"time":"2026-04-28T04:21:02.977Z","pid":40324,"hostname":"BCH25NB-021","msg":"Trace file: "}
+{"level":30,"time":"2026-04-28T04:21:02.990Z","pid":40324,"hostname":"BCH25NB-021","msg":"Setting default timeout for context context=f122322d-5765-482c-8439-21889960be89 to 10000"}
+{"level":30,"time":"2026-04-28T04:21:02.991Z","pid":40324,"hostname":"BCH25NB-021","msg":"End of node method newContext"}
+{"level":30,"time":"2026-04-28T04:21:02.991Z","pid":40324,"hostname":"BCH25NB-021","msg":"Changed active context: context=f122322d-5765-482c-8439-21889960be89"}
+{"level":30,"time":"2026-04-28T04:21:02.997Z","pid":40324,"hostname":"BCH25NB-021","msg":"Start of node method newPage"}
+{"level":30,"time":"2026-04-28T04:21:02.997Z","pid":40324,"hostname":"BCH25NB-021","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@0ae5548c9e5c985424f53f747e767051\"},\"headless\":false,\"_contextStack\":[{\"id\":\"context=f122322d-5765-482c-8439-21889960be89\",\"c\":{\"_type\":\"BrowserContext\",\"_guid\":\"browser-context@6f95904ddbd6e23d67ef4fffbfabca9f\"},\"pageStack\":[],\"options\":{\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":null},\"traceFile\":\"\"}],\"id\":\"browser=5d28d774-f137-4713-93e9-5593c51205b7\"}"}
+{"level":30,"time":"2026-04-28T04:21:03.540Z","pid":40324,"hostname":"BCH25NB-021","msg":"Video path: undefined"}
+{"level":30,"time":"2026-04-28T04:21:03.540Z","pid":40324,"hostname":"BCH25NB-021","msg":"Changed active page"}
+{"level":30,"time":"2026-04-28T04:21:05.997Z","pid":40324,"hostname":"BCH25NB-021","msg":"End of node method newPage"}
+{"level":30,"time":"2026-04-28T04:21:06.015Z","pid":40324,"hostname":"BCH25NB-021","msg":"Start of node method click"}
+{"level":30,"time":"2026-04-28T04:21:06.015Z","pid":40324,"hostname":"BCH25NB-021","msg":"Strict mode is disabled, return first Locator: css=#welcome-note [href=\"https://practice.qabrains.com\"] in page."}
+{"level":30,"time":"2026-04-28T04:21:06.166Z","pid":40324,"hostname":"BCH25NB-021","msg":"End of node method click"}
+{"level":30,"time":"2026-04-28T04:21:06.646Z","pid":40324,"hostname":"BCH25NB-021","msg":"Changed active page"}
+{"level":30,"time":"2026-04-28T04:21:06.655Z","pid":40324,"hostname":"BCH25NB-021","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-04-28T04:21:06.655Z","pid":40324,"hostname":"BCH25NB-021","msg":"Strict mode is disabled, return first Locator: css=[id=\"email\"] in page."}
+{"level":30,"time":"2026-04-28T04:21:07.507Z","pid":40324,"hostname":"BCH25NB-021","msg":"End of node method fillText"}
+{"level":30,"time":"2026-04-28T04:21:07.513Z","pid":40324,"hostname":"BCH25NB-021","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-04-28T04:21:07.513Z","pid":40324,"hostname":"BCH25NB-021","msg":"Strict mode is disabled, return first Locator: css=[id=\"password\"] in page."}
+{"level":30,"time":"2026-04-28T04:21:07.529Z","pid":40324,"hostname":"BCH25NB-021","msg":"End of node method fillText"}
+{"level":30,"time":"2026-04-28T04:21:07.536Z","pid":40324,"hostname":"BCH25NB-021","msg":"Start of node method click"}
+{"level":30,"time":"2026-04-28T04:21:07.536Z","pid":40324,"hostname":"BCH25NB-021","msg":"Strict mode is disabled, return first Locator: css=[type=\"submit\"] in page."}
+{"level":30,"time":"2026-04-28T04:21:07.583Z","pid":40324,"hostname":"BCH25NB-021","msg":"End of node method click"}
+{"level":30,"time":"2026-04-28T04:21:07.591Z","pid":40324,"hostname":"BCH25NB-021","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-04-28T04:21:07.592Z","pid":40324,"hostname":"BCH25NB-021","msg":"Strict mode is disabled, return first Locator: css=button:has-text(\"Logout\") in page."}
+{"level":30,"time":"2026-04-28T04:21:09.979Z","pid":40324,"hostname":"BCH25NB-021","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-04-28T04:21:09.985Z","pid":40324,"hostname":"BCH25NB-021","msg":"Start of node method click"}
+{"level":30,"time":"2026-04-28T04:21:09.985Z","pid":40324,"hostname":"BCH25NB-021","msg":"Strict mode is disabled, return first Locator: css=button:has-text(\"Logout\") in page."}
+{"level":30,"time":"2026-04-28T04:21:10.028Z","pid":40324,"hostname":"BCH25NB-021","msg":"End of node method click"}
+{"level":30,"time":"2026-04-28T04:21:16.780Z","pid":40324,"hostname":"BCH25NB-021","msg":"Removed page=668096ac-d4b3-4f49-877e-95062a18c5ec from context=f122322d-5765-482c-8439-21889960be89 page stack"}
+{"level":30,"time":"2026-04-28T04:21:16.796Z","pid":40324,"hostname":"BCH25NB-021","msg":"Removed page=384798c9-070b-4154-9722-582e7047e8ed from context=f122322d-5765-482c-8439-21889960be89 page stack"}
